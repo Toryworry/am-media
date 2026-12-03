@@ -16,7 +16,7 @@ for f in os.listdir('/home/claude/day/photos'):
 NB = ' '
 P = {}  # photo choices, filled in below after reviewing downloads
 N = {
- 'honda': {'cover': 'edit', 'photo': 'HONDA1', 'photo2': 'HONDA2', 'photo3': 'HONDA3', 'photo4': 'HONDA4', 'pos2': '50% 50%', 'pos3': '50% 55%',
+ 'honda': {'cover': 'edit', 'photo': 'honda_honda_ext1.jpg', 'photo2': 'honda_honda_bannercrop.jpg', 'photo3': 'honda_honda_int1.jpg', 'photo4': 'honda_honda_cs3.jpg', 'pos2': '50% 50%', 'pos3': '50% 55%',
   'ua': dict(t1='Нова Honda Alpha', t2='їде в Європу', sub='Електрокросовер серії Honda 0',
              items=[f'165{NB}к.с., передній привід', f'З 15 до 80% — за 32 хвилини', f'Кліренс 220{NB}мм', 'У Європі — з 2027 року'],
              factsnote='далі цифри →', big='502', bigunit=f'{NB}км', bigcap='на одному заряді',
@@ -27,7 +27,7 @@ N = {
              factsnote='tālāk skaitļi →', big='502', bigunit=f'{NB}km', bigcap='ar vienu uzlādi',
              badge=f'4,36{NB}m', badgesub='garums', statsub=f'548{NB}l – bagāžnieks',
              q1='Vai jūs izvēlētos elektrisko', q2='Honda Alpha?')},
- 'neira': {'cover': 'dark', 'photo': 'NEIRA1', 'photo2': 'NEIRA2', 'photo3': 'NEIRA3', 'photo4': 'NEIRA4', 'pos2': '50% 50%', 'pos3': '50% 55%',
+ 'neira': {'cover': 'dark', 'photo': 'hyundai_hyundai_meta.jpg', 'photo2': 'hyundai_hyundai_pr.jpg', 'photo3': 'hyundai_hyundai_gaw.jpg', 'photo4': 'hyundai_hyundai_cluster.jpg', 'pos2': '50% 50%', 'pos3': '50% 55%',
   'ua': dict(badgeC='', title1='7-місний Hyundai', title2='за 17 тисяч євро', sub='Новий електромобіль Neira',
              items=['7 місць у три ряди', 'Дві 12,3-дюймові панелі', '«Близнюк» Kia Carens Clavis EV', 'Поки — лише в Індонезії'],
              factsnote='далі цифри →', big=f'17{NB}000{NB}€', bigunit='', bigcap='стартова ціна',
@@ -37,7 +37,7 @@ N = {
              items=['7 vietas trīs rindās', 'Divi 12,3 collu displeji', 'Kia Carens Clavis EV “dvīnis”', 'Pagaidām – tikai Indonēzijā'],
              factsnote='tālāk skaitļi →', big=f'17{NB}000{NB}€', bigunit='', bigcap='sākuma cena',
              badge='7', badgesub='vietas', statsub='2027 – pirmie auto pircējiem',
-             q1='Vai jūs izvēlētos 7 vietīgu', q2='Hyundai elektroauto?')},
+             q1=f'Vai jūs izvēlētos 7{NB}vietīgu', q2='Hyundai elektroauto?')},
 }
 for k, v in P.items():
     N[k].update(v)
