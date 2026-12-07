@@ -1,0 +1,39 @@
+name: fetch-photos
+on:
+  push:
+    paths: ['fetch/*.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fetch-photos
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - name: Download listed files
+        run: |
+          set -u
+          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+          for f in fetch/*.txt; do
+            while read -r dest url; do
+              [ -z "${dest:-}" ] && continue
+              [ -f "incoming/$dest" ] && continue
+              mkdir -p "incoming/$(dirname "$dest")"
+              ok=0
+              for i in 1 2 3; do
+                if curl -sfL --max-time 60 -A "$UA" -H 'Referer: https://automoto.ua/' -o "incoming/$dest" "$url"; then ok=1; break; fi
+                sleep 3
+              done
+              [ $ok = 1 ] || { echo "FAIL $dest $url"; echo "$dest $url" >> "incoming/FAILED.txt"; }
+            done < "$f"
+            git mv "$f" "$f.done"
+          done
+      - name: Commit
+        run: |
+          git config user.name "fetch-bot"
+          git config user.email "fetch-bot@users.noreply.github.com"
+          git add -A incoming fetch
+          git commit -qm "fetch: downloaded photos" || exit 0
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
