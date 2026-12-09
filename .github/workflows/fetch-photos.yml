@@ -22,10 +22,17 @@ jobs:
               [ -f "incoming/$dest" ] && continue
               mkdir -p "incoming/$(dirname "$dest")"
               ok=0
-              for i in 1 2 3; do
-                if curl -sfL --max-time 60 -A "$UA" -H 'Referer: https://automoto.ua/' -o "incoming/$dest" "$url"; then ok=1; break; fi
-                sleep 3
+              cands="$url"
+              case "$url" in *cdn.automoto.ua*-xxl.avif) b="${url%-xxl.avif}"; cands="$url $b-xxl.jpg $b-xl.avif $b-xl.jpg";; esac
+              for i in 1 2; do
+                for u in $cands; do
+                  code=$(curl -sL --max-time 30 -A "$UA" -H 'Referer: https://automoto.ua/' -o "incoming/$dest" -w '%{http_code}' "$u" || true)
+                  if [ "$code" = 200 ] && [ -s "incoming/$dest" ]; then ok=1; echo "OK $dest <- ${u##*-}"; break 2; fi
+                  echo "try $dest ${u##*-} -> $code"
+                done
+                sleep 2
               done
+              [ $ok = 1 ] || rm -f "incoming/$dest"
               [ $ok = 1 ] || { echo "FAIL $dest $url"; echo "$dest $url" >> "incoming/FAILED.txt"; }
             done < "$f"
             git mv "$f" "$f.done"
