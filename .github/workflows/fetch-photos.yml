@@ -13,30 +13,7 @@ jobs:
       - uses: actions/checkout@v4
         with: { fetch-depth: 1 }
       - name: Download listed files
-        run: |
-          set -u
-          UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-          for f in fetch/*.txt; do
-            while read -r dest url; do
-              [ -z "${dest:-}" ] && continue
-              [ -f "incoming/$dest" ] && continue
-              mkdir -p "incoming/$(dirname "$dest")"
-              ok=0
-              cands="$url"
-              case "$url" in *cdn.automoto.ua*-xxl.avif) b="${url%-xxl.avif}"; cands="$url $b-xxl.jpg $b-xl.avif $b-xl.jpg";; esac
-              for i in 1 2; do
-                for u in $cands; do
-                  code=$(curl -sL --max-time 30 -A "$UA" -H 'Referer: https://automoto.ua/' -o "incoming/$dest" -w '%{http_code}' "$u" || true)
-                  if [ "$code" = 200 ] && [ -s "incoming/$dest" ]; then ok=1; echo "OK $dest <- ${u##*-}"; break 2; fi
-                  echo "try $dest ${u##*-} -> $code"
-                done
-                sleep 2
-              done
-              [ $ok = 1 ] || rm -f "incoming/$dest"
-              [ $ok = 1 ] || { echo "FAIL $dest $url"; echo "$dest $url" >> "incoming/FAILED.txt"; }
-            done < "$f"
-            git mv "$f" "$f.done"
-          done
+        run: python3 .github/scripts/fetch.py
       - name: Commit
         run: |
           git config user.name "fetch-bot"

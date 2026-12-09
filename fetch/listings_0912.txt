@@ -59,3 +59,4 @@
 0912/t5/08.avif https://cdn.automoto.ua/auto/volkswagen-transporter-siniy-legkovoy-furgon-do-1-5t-2005-wv2zzz7hz6h026135-73823205-1702825524-xxl.avif
 0912/t5/09.avif https://cdn.automoto.ua/auto/volkswagen-transporter-siniy-legkovoy-furgon-do-1-5t-2005-wv2zzz7hz6h026135-73823205-1702825525-xxl.avif
 0912/t5/10.avif https://cdn.automoto.ua/auto/volkswagen-transporter-siniy-legkovoy-furgon-do-1-5t-2005-wv2zzz7hz6h026135-73823205-1702825528-xxl.avif
+
