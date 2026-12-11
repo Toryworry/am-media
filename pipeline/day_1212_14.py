@@ -6,7 +6,7 @@ from playwright.async_api import async_playwright
 
 # Creatives for 12–14.12.2026 (Friday batch). 10:00 = light (edit) cover, 20:00 = dark cover.
 REPO = '/home/claude/am-media'
-CR = {'amg_': 'Mercedes-AMG', 'm5_': 'BMW', 'g90_': 'Genesis'}   # ev_ and q7_ are Pexels: not signed
+CR = {'mas_': 'Maserati', 'amg_': 'Mercedes-AMG', 'm5_': 'BMW', 'g90_': 'Genesis'}   # ev_ and q7_ are Pexels: not signed
 for f in os.listdir('/home/claude/day/photos'):
     for pre, b in CR.items():
         if f.startswith(pre):
@@ -25,6 +25,17 @@ N = {
              factsnote='tālāk skaitļi →', big='36,5', bigunit='%', bigcap='elektroauto daļa novembrī',
              badge='47%', badgesub='Francija', statsub='38% – Vācija, 34% – Lielbritānija',
              q1='Vai jūs tagad pirktu', q2='elektroauto?')},
+ 'mas': {'cover': 'dark', 'photo': 'mas_3218937.jpg', 'photo2': 'mas_3218949.jpg', 'photo3': 'mas_3218940.jpg', 'photo4': 'mas_3218928.jpg', 'pos2': '50% 45%', 'pos3': '50% 55%',
+  'ua': dict(badgeC='', title1='Maserati Tridente', title2='100 років тризубу', sub='Концепт, за яким малюватимуть нові Maserati',
+             items=['Двері «крила чайки»', 'Тризуб з металу замість решітки', 'Екран висувається, лише коли потрібен', 'Заводиться механічним ключем'],
+             factsnote='далі цифри →', big='100', bigunit=f'{NB}років', bigcap='тризубу Maserati',
+             badge='1926', badgesub='перша перемога — Targa Florio', statsub='V8 — новий мотор для майбутніх моделей',
+             q1='А вам подобається', q2='новий стиль Maserati?'),
+  'lv': dict(badgeC='', title1='Maserati Tridente', title2='trijzobim 100 gadi', sub='Koncepcija nākamajiem Maserati',
+             items=['«Kaijas spārnu» durvis', 'Metāla trijzobis restes vietā', 'Ekrāns izbīdās tikai, kad vajadzīgs', 'Iedarbina ar mehānisku atslēgu'],
+             factsnote='tālāk skaitļi →', big='100', bigunit=f'{NB}gadi', bigcap='Maserati trijzobim',
+             badge='1926', badgesub='pirmā uzvara – Targa Florio', statsub='V8 – jauns motors nākamajiem modeļiem',
+             q1='Vai jums patīk', q2='jaunais Maserati stils?')},
  'amg': {'cover': 'edit', 'photo': 'amg_400f3a.jpg', 'photo2': 'amg_2863e9.jpg', 'photo3': 'amg_6c4984.jpg', 'photo4': 'amg_99079e.jpg', 'pos2': '50% 55%', 'pos3': '50% 55%',
   'ua': dict(t1=f'AMG C{NB}53', t2='<br>тепер електро', sub=f'До 680{NB}к.с. і два мотори',
              items=[f'До 680{NB}к.с. і 1{NB}080{NB}Н·м', f'До сотні — за 3,2{NB}с', f'Запас ходу — до 666{NB}км', 'Імітує звук рядної «шістки»'],
@@ -74,7 +85,7 @@ N = {
 }
 
 DAYS = {
- '2026-12-12': {'ua': ['ev'], 'lv': ['ev']},          # 20:00 — TBD (Golf Hybrid replaced, waiting for Viktoriia)
+ '2026-12-12': {'ua': ['ev', 'mas'], 'lv': ['ev', 'mas']},
  '2026-12-13': {'ua': ['amg', 'm5'], 'lv': ['amg', 'm5']},
  '2026-12-14': {'ua': ['g90', 'q7'], 'lv': ['g90', 'q7']},
 }
