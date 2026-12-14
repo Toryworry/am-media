@@ -25,7 +25,7 @@ N = {
              factsnote='tālāk skaitļi →', big='26', bigunit=f'{NB}mēneši', bigcap='tik ilgi izstrādāja jauno Skyline',
              badge='14', badgesub='Skyline paaudze', statsub='6 – pārnesumi manuālajā kārbā',
              q1='Vai jūs izvēlētos jauno Skyline', q2='ar manuālo kārbu?')},
- 'fl': {'cover': 'dark', 'photo': 'fl_teaser.jpg', 'photo2': 'fl_logo.jpg', 'photo3': 'fl_badge.jpg', 'photo4': 'fl_teaser.jpg', 'pos2': '50% 50%', 'pos3': '50% 50%',
+ 'fl': {'cover': 'dark', 'photo': 'fl_teaser.jpg', 'photo2': 'pxl_3323202.jpg', 'photo3': 'fl_badge.jpg', 'photo4': 'fl_teaser.jpg', 'pos2': '50% 50%', 'pos3': '50% 50%',
   'ua': dict(badgeC='', title1='Ford Frontline', title2='дешевший за Ranger', sub='Простий робочий пікап без наворотів',
              items=['Робочий пікап без зайвих наворотів', 'Для фермерів, майстрів і малого бізнесу', 'Прем\'єра — у 2027 році', 'Ціну й мотори поки не назвали'],
              factsnote='далі цифри →', big='−20', bigunit='%', bigcap='на стільки дешевше обійдуться матеріали, ніж для Ranger',
