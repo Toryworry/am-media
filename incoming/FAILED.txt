@@ -11,3 +11,9 @@ press_1212/m5_12-16x9-gy.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/w
 press_1212/m5_13-16x9-gy.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/topics/magazine-article-pool/2026/secret-garage-m5-touring-e39/bmw-m-magazine-secret-garage-m5-touring-e39-13-16x9-gy.jpg?imwidth=1920
 press_1212/m5_01-9x16-st.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/topics/magazine-article-pool/2026/secret-garage-m5-touring-e39/bmw-m-magazine-secret-garage-m5-touring-e39-01-9x16-st.jpg?imwidth=1920
 press_1212/m5_11-16x9-gy.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/topics/magazine-article-pool/2026/secret-garage-m5-touring-e39/bmw-m-magazine-secret-garage-m5-touring-e39-11-16x9-gy.jpg?imwidth=1920
+1512/lacetti/03.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-3.jpg
+1512/lacetti/01.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-1.jpg
+1512/lacetti/02.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-2.jpg
+1512/lacetti/04.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-4.jpg
+1512/lacetti/08.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-8.jpg
+1512/lacetti/05.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-5.jpg
