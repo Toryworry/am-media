@@ -20,3 +20,4 @@ press_1212/m5_11-16x9-gy.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/w
 press_1218/shop-three-quarters-rear.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake-three-quarters-rear.jpg
 press_1218/shop.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake.jpg
 press_1218/shop-engine.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake-engine.jpg
+press_1218/px_6315.jpg https://images.pexels.com/photos/6315/pexels-photo-6315.jpeg?auto=compress&cs=tinysrgb&w=2000
