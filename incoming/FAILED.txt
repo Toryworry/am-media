@@ -17,3 +17,6 @@ press_1212/m5_11-16x9-gy.jpg https://www.bmw-m.com/content/dam/bmw/marketBMW_M/w
 1512/lacetti/04.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-4.jpg
 1512/lacetti/08.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-8.jpg
 1512/lacetti/05.jpg https://i0.rst.ua/oldcars/chevrolet/lacetti/big/15527807-5.jpg
+press_1218/shop-three-quarters-rear.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake-three-quarters-rear.jpg
+press_1218/shop.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake.jpg
+press_1218/shop-engine.jpg https://theshopmag.com/wp-content/uploads/2026/12/2027-60th-Anniversary-Shelby-Super-Snake-engine.jpg
