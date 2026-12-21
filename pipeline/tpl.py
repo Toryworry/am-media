@@ -114,7 +114,7 @@ def slide_cta(m, n, t, idx, total):
 <img src="{PH}{n.get('photo4', n['photo'])}" style="position:absolute;left:48px;top:160px;width:984px;height:560px;object-fit:cover;object-position:50% 50%;border-radius:28px">
 <div style="position:absolute;left:72px;top:690px;transform:rotate(-3deg);background:{m['accent']};color:{m['ink']};font-weight:900;font-size:34px;letter-spacing:2px;padding:10px 22px">{m['question']}</div>
 {pcr(m, n.get('photo4', n['photo']), c['cr'], 'right:72px;top:732px')}
-<div style="position:absolute;left:72px;right:72px;top:800px;{COND};font-size:{100 if len(t['q1']+t['q2'])<=40 else 80}px;line-height:.95;letter-spacing:-2px">{t['q1']} <span style="color:{m['accentText']}">{t['q2']}</span></div>
+<div style="position:absolute;left:72px;right:72px;top:800px;{COND};font-size:{t.get('qsize') or (100 if len(t['q1']+t['q2'])<=40 else 80)}px;line-height:.95;letter-spacing:-2px">{t['q1']} <span style="color:{m['accentText']}">{t['q2']}</span></div>
 <div style="position:absolute;left:72px;top:1125px;{CAV};font-size:58px;transform:rotate(-2deg)">{m['comments']}</div>
 ''')
 
