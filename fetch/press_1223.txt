@@ -1,0 +1,16 @@
+press_1223/hrc_1.jpg https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2026/01/c260109aeng/web/c260109a_001L.jpg
+press_1223/hrc_2.jpg https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2026/01/c260109aeng/web/c260109a_002L.jpg
+press_1223/hrc_3.jpg https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2026/01/c260109aeng/c260109aeng_02.jpg
+press_1223/hrc_booth.jpg https://global.honda/content/dam/site/global-en/newsroom-new/cq_img/news/2026/12/c261222eng/c261222_01.jpg
+press_1223/bx_hero.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342090&w=1620&h=936&crop=1&public=1&cs=6581d5ef08eacccb
+press_1223/bx_gal4.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342648&w=1440&h=812&crop=1&public=1&cs=a1fa89a3c9f323d0
+press_1223/bx_t.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342099&w=3811&h=5716&crop=0&public=1&cs=0533d33c8b8ae263
+press_1223/bx_dev.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341752&w=1935&h=1089&crop=1&public=1&cs=861512272aedc397
+press_1223/bx_dv.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341849&w=1440&h=812&crop=1&public=1&cs=d37c88d15b172f67
+press_1223/bx_fi.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341846&w=1440&h=812&crop=1&public=1&cs=701c59d20e0d0390
+press_1223/bx_lv.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341853&w=1440&h=812&crop=1&public=1&cs=0653151e285a32b2
+press_1223/bx_it.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341855&w=1440&h=812&crop=1&public=1&cs=64cf3d4387fb839d
+press_1223/bx_p1.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341564&w=1440&h=812&crop=1&public=1&cs=9919082a61fbd08d
+press_1223/bx_p2.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=341566&w=1440&h=812&crop=1&public=1&cs=c907aa83a750cb3e
+press_1223/bx_studio.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342199&w=1440&h=812&crop=1&public=1&cs=bdb10a5cadb6b36a
+press_1223/bx_line.jpg https://porschepictures.flowcenter.de/pmdb/thumbnail.cgi?id=342649&w=1035&h=582&crop=1&public=1&cs=ef0c6dd887bbf4c9
