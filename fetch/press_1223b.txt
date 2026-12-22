@@ -1,0 +1,5 @@
+press_1223/hrc_cs1.jpg https://www.carscoops.com/wp-content/uploads/2025/12/Honda-Civic-Type-R-HRC-Concept-Tokyo-Auto-Salon-1-copy.jpg
+press_1223/hrc_cs2.jpg https://www.carscoops.com/wp-content/uploads/2025/12/Honda-Civic-Type-R-HRC-Concept-Tokyo-Auto-Salon-2-copy.jpg
+press_1223/hrc_tfl.webp https://tflcar.com/wp-content/uploads/2026/01/Honda-Type-R-HRC-Concept-1-e1767988357681.webp
+press_1223/hrc_jp1.webp https://www.honda.co.jp/autosalon/assets/img/2026/img_display-concept01a.webp
+press_1223/hrc_jp2.webp https://www.honda.co.jp/autosalon/assets/img/2026/img_display-concept01b.webp
