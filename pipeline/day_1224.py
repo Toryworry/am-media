@@ -25,7 +25,7 @@ N = {
              factsnote='tālāk skaitļi →', big='860+', bigunit=f'{NB}km', bigcap='ar vienu bāku',
              badge=f'no 4,6{NB}l', badgesub='patēriņš uz 100 km', statsub=f'Bākas tilpums – 40{NB}l',
              qsize=88, q1='Vai jūs izvēlētos', q2='<br>hibrīda Octavia?')},
- 'golf': {'cover': 'dark', 'photo': 'vw_golfnew.jpg', 'photo2': 'vw_wob.jpg', 'photo3': 'vw_id3.jpg', 'photo4': 'vw_vs.jpg', 'pos2': '50% 50%', 'pos3': '50% 60%',
+ 'golf': {'cover': 'dark', 'photo': 'vw_golfnew.jpg', 'photo2': 'vw_wob.jpg', 'photo3': 'vw_id3.jpg', 'photo4': 'vw_id3full.jpg', 'pos2': '50% 50%', 'pos3': '50% 60%',
   'ua': dict(badgeC='', title1='Golf залишає', title2='рідний завод', sub='На його місце у Вольфсбурзі прийде електричний ID.3 Neo',
              items=['Golf збирають у Вольфсбурзі з 1974 року', 'Його виробництво переїжджає до Мексики', 'З 2027 року тут збиратимуть ID.3 Neo', 'Це перший електромобіль ID на цьому заводі'],
              factsnote='далі цифри →', big='4→2', bigunit='', bigcap='складальних ліній залишать у Вольфсбурзі',
