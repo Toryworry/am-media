@@ -1,0 +1,3 @@
+press_1224/vw_s_golf1.html https://www.volkswagen-newsroom.com/en/search?query=new%20Golf
+press_1224/vw_s_golf2.html https://www.volkswagen-newsroom.com/en/search?query=Golf%20GTI%20Edition%2050
+press_1224/vw_s_golf3.html https://www.volkswagen-newsroom.com/en/search?query=Golf%2050%20years
