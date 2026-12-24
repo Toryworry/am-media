@@ -44,3 +44,8 @@ press_1219/vin_20.jpg https://www.newsauto.it/wp-content/uploads/2026/12/Range-R
 press_1219/vin_21.jpg https://www.newsauto.it/wp-content/uploads/2026/12/Range-Rover-Classic-V12-Coupe-Vinile-21.jpg
 press_1219/tv_cockpit.jpg https://media.1815.io/topgear/i/full/2026/12/Vinile-Range-Rover-Classic-V12-Coupe-cockpit.jpg
 press_1224/vw_golf.html https://www.volkswagen-newsroom.com/en/golf-3570
+press_2512/aud_corp.jpg https://eletric-vehicles.com/wp-content/uploads/2026/12/Audi_Corporate.jpg
+press_2512/html_pexels_snow.html https://www.pexels.com/search/car%20snow/
+press_2512/html_pexels_volvo.html https://www.pexels.com/search/volvo%20interior/
+press_2512/html_pexels_enzo.html https://www.pexels.com/search/red%20ferrari/
+press_2512/html_volvo_media.html https://www.media.volvocars.com/global/en-gb/media/photos
