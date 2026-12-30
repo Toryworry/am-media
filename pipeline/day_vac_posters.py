@@ -37,9 +37,6 @@ def poster2(m,s,i,n,H):
         a=h.index('<div style="position:absolute;left:64px;top:500px') if '<div style="position:absolute;left:64px;top:500px' in h else -1
     return h
 ONE={
- 'warm':('2027-01-04',{'ua':dict(l=[('«Прогрію',560,0),('5 хвилин',950,34),('і поїду»',560,34)],sub='минуло 40 хвилин',bar=(0,700)),
-                       'lv':dict(l=[('«Iesildīšu',560,0),('5 minūtes',950,56),('un braukšu»',620,44)],sub='pagājušas 40 minūtes',bar=(0,700))},
-         dict(img='k_snow.png',x=90,y=850,w=960,h=422,c=(600,640,420),subw=420,suby=760,star=(520,770),foot='')),
  'golf1':('2027-01-07',{'ua':dict(l=[('Яким було',560,0),('ваше перше',740,34),('авто?',760,36)],sub='марка, рік і найсмішніша історія ↓',bar=(0,560)),
                         'lv':dict(l=[('Kāds bija',560,0),('jūsu pirmais',800,44),('auto?',620,46)],sub='marka, gads un smieklīgākais stāsts ↓',bar=(0,560))},
          dict(img='k_golf1.png',x=60,y=905,w=970,h=396,c=(660,740,330),subw=420,suby=800,star=(960,700),foot='',cr='Volkswagen')),
