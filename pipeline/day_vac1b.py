@@ -10,22 +10,24 @@ def lines(ls):
     # each line: (text, width, gap before)
     return ''.join(f'<div data-w="{w}" style="font-family:SofiaXC;font-weight:900;font-feature-settings:&quot;ss01&quot;;text-transform:uppercase;line-height:.74;letter-spacing:-.012em;white-space:nowrap;margin-top:{g}px"><span>{t}</span></div>' for t,w,g in ls)
 def poster(m, s, i, n, H):
-    if H==1920: s={**s,'x':250,'y':800,'w':780,'h':610,'c':(610,600,400),'suby':700,'subw':560,'foot':'','sub':'усі обіцянки в пості ↗' if m['lang']=='ua' else 'visas apņemšanās ierakstā ↗','star':(900,520)}
+    if H==1920 and s.get('auto',1): s={**s,'x':250,'y':800,'w':780,'h':610,'c':(610,600,400),'suby':700,'subw':560,'foot':'','sub':'усі обіцянки в пості ↗' if m['lang']=='ua' else 'visas apņemšanās ierakstā ↗','star':(900,520)}
     st=H==1920; oy=190 if st else 0
     ar='<svg width="56" height="30" viewBox="0 0 56 30" fill="none" stroke="#141312" stroke-width="3"><path d="M0 15H53M40 2l13 13-13 13"/></svg>'
     shadow=f'<div style="position:absolute;left:{s["x"]+s["w"]*.04}px;top:{s["y"]+oy*1.6+s["h"]-34}px;width:{s["w"]*.92}px;height:56px;border-radius:50%;background:rgba(20,15,10,.42);filter:blur(20px)"></div>' if s.get('shadow',1) else ''
     y2=oy*1.6
     pic=f'<img src="{PH}{s["img"]}" style="position:absolute;left:{s["x"]}px;top:{s["y"]+y2}px;width:{s["w"]}px">' if not s.get('round') else f'<div style="position:absolute;left:{s["x"]}px;top:{s["y"]+y2}px;width:{s["w"]}px;height:{s["w"]}px;border-radius:50%;background:url({PH}{s["img"]}) center/cover"></div>'
+    if s.get('rect'): pic=f'<div style="position:absolute;left:{s["x"]}px;top:{s["y"]+y2}px;width:{s["w"]}px;height:{s["h"]}px;border-radius:40px;background:url({PH}{s["img"]}) center/cover"></div>'
+    if s.get('none'): pic=''
     c=s['c']; bar=s['bar']
     return page(W,H,BG,INK,f"""
-<div style="position:absolute;left:64px;right:64px;top:{230 if st else 56}px;display:flex;align-items:center;gap:32px"><img src="{m['logo']}" style="height:{m['logoH']}px"><div style="flex:1;height:2px;background:#141312"></div><div style="font-size:26px;font-weight:500">{'' if st else f'{i}/{n}'}</div>{ar if i<n else ''}</div>
+<div style="position:absolute;left:64px;right:64px;top:{230 if st else 56}px;display:flex;align-items:center;gap:32px"><img src="{m['logo']}" style="height:{m['logoH']}px"><div style="flex:1;height:2px;background:#141312"></div><div style="font-size:26px;font-weight:500">{'' if st or n==1 else f'{i}/{n}'}</div>{ar if i<n else ''}</div>
 <div style="position:absolute;left:{c[0]}px;top:{c[1]+y2}px;width:{c[2]}px;height:{c[2]}px;border-radius:50%;background:{m['accent']}"></div>
 <div style="position:absolute;left:60px;top:{s.get('ty',178)+oy}px">{lines(s['l'])}</div>
 <div id="bar" style="position:absolute;left:0;top:0;width:{bar[1]}px;height:46px;background:{m['accent']};opacity:.9;mix-blend-mode:multiply"></div>
 {shadow}{pic}
 <div style="position:absolute;left:64px;top:{s['suby']+y2}px;width:{s.get('subw',340)}px;font-size:34px;line-height:1.22;font-weight:500">{s['sub']}<div style="width:80px;height:2px;background:#141312;margin-top:26px"></div></div>
 {f'<div style="position:absolute;left:{s["star"][0]}px;top:{s["star"][1]+y2}px">{STAR.format(64)}</div>' if s.get('star') else ''}
-<div style="position:absolute;left:64px;bottom:{300 if st else 48}px;{SM}">{s['foot']}</div>{FIT}""")
+<div style="position:absolute;left:64px;bottom:{300 if st else 48}px;{SM}">{s['foot']}</div>{s.get('extra','').replace('@Y',str(int(y2)))}{FIT}""")
 F={'ua':'2027 / обіцянки / чесно','lv':'2027 / apņemšanās / godīgi'}
 S={'ua':[
  dict(l=[('Обіцянки',950,0),('на рік',330,34),('кожного',420,30),('автомобіліста',640,30)],img='v_front.png',x=440,y=838,w=600,h=469,c=(660,700,330),bar=(300,760),sub='гортайте й шукайте тут себе',subw=300,suby=1080,star=(960,640)),
@@ -53,4 +55,4 @@ async def main():
                     await pg.wait_for_selector('body[data-ok]'); await pg.wait_for_timeout(250)
                     await pg.screenshot(path=f'{d}/promises_{suf}.jpg',type='jpeg',quality=90)
         await b.close()
-asyncio.run(main())
+if __name__=='__main__': asyncio.run(main())
