@@ -49,3 +49,5 @@ press_2512/html_pexels_snow.html https://www.pexels.com/search/car%20snow/
 press_2512/html_pexels_volvo.html https://www.pexels.com/search/volvo%20interior/
 press_2512/html_pexels_enzo.html https://www.pexels.com/search/red%20ferrari/
 press_2512/html_volvo_media.html https://www.media.volvocars.com/global/en-gb/media/photos
+press_3112/html_px_fiat.html https://www.pexels.com/search/fiat/
+press_3112/html_px_fiat500.html https://www.pexels.com/search/fiat%20500/
