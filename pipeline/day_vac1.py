@@ -48,7 +48,7 @@ async def main():
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         pg = await b.new_page()
         for mk in ('ua','lv'):
-            for date, key, fn, tk in (('2026-12-31','newyear',greet,'ny'),('2027-01-01','promises',meme1,'m1')):
+            for date, key, fn, tk in (('2026-12-31','newyear',greet,'ny'),):
                 d = f'{REPO}/{date}/{mk}'; os.makedirs(d, exist_ok=True)
                 for H, suf in ((1350,'1'),(1920,'story1')):
                     open('/home/claude/day/d.html','w').write(fn(MK[mk], T[mk][tk], H))
