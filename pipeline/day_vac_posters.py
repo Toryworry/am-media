@@ -8,15 +8,16 @@ def ph(*a): return a
 QU={'ua':dict(f='відповідь — на останньому слайді',ans='Відповіді',cnt='скільки вгадали? пишіть у коментарях ↓',photo='Фото'),
     'lv':dict(f='atbilde – pēdējā slaidā',ans='Atbildes',cnt='cik atpazināt? rakstiet komentāros ↓',photo='Foto')}
 W4=[(.519,.511,.17),(.45,.50,.18),(.514,.514,.29),(.50,.52,.14)]
+R4=[(0.6824, 0.4059, 0.1016), (0.4545, 0.3365, 0.165), (0.5115, 0.2925, 0.1596), (0.3729, 0.3321, 0.0629)]
 def game(mk, kind):
     m=MK[mk];q=QU[mk]; out=[]
     if kind=='wheel':
         t={'ua':[('Вгадай авто',760,0),('за кермом',950,34)],'lv':[('Atpazīsti auto',760,0),('pēc stūres',950,56)]}[mk]
         out.append(dict(l=t,img='w0.jpg',round=1,shadow=0,x=330,y=640,w=640,h=640,c=(270,600,560),sub={'ua':'4 керма й жодного логотипа','lv':'4 stūres un neviena logotipa'}[mk],subw=230,suby=740,star=(960,590),bar=(0,740),extra=disc(330+.5*640,640+.5*640,130,m)))
         for k in range(4):
-            fx,fy,fd=W4[k]; X,Y,D=150,420,800
-            out.append(dict(l=[({'ua':'Кермо','lv':'Stūre'}[mk],420,0)],img=f'w{k+1}.jpg',round=1,shadow=0,x=X,y=Y,w=D,h=D,c=(90,360,560),sub='',suby=2500,bar=(0,330),
-              extra=disc(X+fx*D,Y+fy*D,fd*D,m)+f'<div style="position:absolute;right:64px;top:calc(180px + @Ypx);font-family:SofiaXC;font-weight:900;font-size:300px;line-height:.74;color:{m["accent"]}">{k+1}</div>',foot=q['f']))
+            fx,fy,fd=R4[k]
+            out.append(dict(l=[({'ua':'Кермо','lv':'Stūre'}[mk],420,0)],img=f'r{k+1}.jpg',rect=1,shadow=0,x=64,y=500,w=952,h=657,c=(560,380,440),sub='',suby=2500,star=(90,400),bar=(0,330),
+              extra=disc(64+fx*952,500+fy*952,max(fd*952,72),m)+f'<div style="position:absolute;right:64px;top:calc(180px + @Ypx);font-family:SofiaXC;font-weight:900;font-size:300px;line-height:.74;color:{m["accent"]}">{k+1}</div>',foot=q['f']))
         names={'ua':['VW Beetle, «Жук»','Ford Mustang','Fiat 500','BMW iX'],'lv':['VW Beetle, «Vabole»','Ford Mustang','Fiat 500','BMW iX']}[mk];th='w';c=f"{q['photo']}: Volkswagen, Fiat, BMW"
     else:
         t={'ua':[('Вгадай авто',760,0),('за ліхтарями',950,34)],'lv':[('Atpazīsti auto',760,0),('pēc lukturiem',950,56)]}[mk]
