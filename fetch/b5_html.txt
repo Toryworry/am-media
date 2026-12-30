@@ -1,0 +1,6 @@
+b5_html/a.html https://www.volkswagen-newsroom.com/en/search?query=Passat%20B5%202003
+b5_html/b.html https://www.volkswagen-newsroom.com/en/search?query=Passat%20B5%20GP
+b5_html/c.html https://www.volkswagen-newsroom.com/en/search?query=Passat%20fifth%20generation
+b5_html/d.html https://www.volkswagen-newsroom.com/en/passat-b1-19731980-19534
+b5_html/e.html https://commons.wikimedia.org/wiki/Category:Volkswagen_Passat_B5_facelift
+b5_html/f.html https://commons.wikimedia.org/wiki/Category:Volkswagen_Passat_B5.5
