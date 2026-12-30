@@ -1,0 +1,10 @@
+vac_html/p1.html https://www.volkswagen-newsroom.com/en/images/detail/passat-first-generation-hatchback-saloon-1973-18129
+vac_html/p2.html https://www.volkswagen-newsroom.com/en/images/detail/passat-b1-1973-1980-85611
+vac_html/p2b.html https://www.volkswagen-newsroom.com/en/images/detail/passat-b1-1973-1980-85603
+vac_html/p2c.html https://www.volkswagen-newsroom.com/en/images/detail/passat-b1-1973-1980-85614
+vac_html/p3.html https://www.volkswagen-newsroom.com/en/images/detail/since-january-1974-the-passat-as-a-variant-27440
+vac_html/p3b.html https://www.volkswagen-newsroom.com/en/images/detail/since-january-1974-the-passat-as-a-variant-27441
+vac_html/s_b9.html https://www.volkswagen-newsroom.com/en/search?query=new%20Passat%20Variant%202023
+vac_html/s_30m.html https://www.volkswagen-newsroom.com/en/search?query=30%20million%20Passat
+vac_html/s_tig.html https://www.volkswagen-newsroom.com/en/search?query=ID.%20Tiguan
+vac_html/s_beetle.html https://www.volkswagen-newsroom.com/en/search?query=Beetle%20interior%20steering%20wheel
