@@ -8,7 +8,7 @@ def ph(*a): return a
 QU={'ua':dict(f='відповідь — на останньому слайді',ans='Відповіді',cnt='скільки вгадали? пишіть у коментарях ↓',photo='Фото'),
     'lv':dict(f='atbilde – pēdējā slaidā',ans='Atbildes',cnt='cik atpazināt? rakstiet komentāros ↓',photo='Foto')}
 W4=[(.519,.511,.17),(.45,.50,.18),(.514,.514,.29),(.50,.52,.14)]
-R4=[(0.6824, 0.4059, 0.1016), (0.4545, 0.3365, 0.165), (0.5115, 0.2925, 0.1596), (0.3729, 0.3321, 0.0629)]
+R4=[(0.5767, 0.2927, 0.1466), (0.4935, 0.3149, 0.0974), (0.5115, 0.2925, 0.1596), (0.3729, 0.3321, 0.0629)]
 def game(mk, kind):
     m=MK[mk];q=QU[mk]; out=[]
     if kind=='wheel':
@@ -18,7 +18,7 @@ def game(mk, kind):
             fx,fy,fd=R4[k]
             out.append(dict(l=[({'ua':'Кермо','lv':'Stūre'}[mk],420,0)],img=f'r{k+1}.jpg',rect=1,shadow=0,x=64,y=500,w=952,h=657,c=(560,380,440),sub='',suby=2500,star=(90,400),bar=(0,330),
               extra=disc(64+fx*952,500+fy*952,max(fd*952,72),m)+f'<div style="position:absolute;right:64px;top:calc(180px + @Ypx);font-family:SofiaXC;font-weight:900;font-size:300px;line-height:.74;color:{m["accent"]}">{k+1}</div>',foot=q['f']))
-        names={'ua':['VW Beetle, «Жук»','Ford Mustang','Fiat 500','BMW iX'],'lv':['VW Beetle, «Vabole»','Ford Mustang','Fiat 500','BMW iX']}[mk];th='w';c=f"{q['photo']}: Volkswagen, Fiat, BMW"
+        names={'ua':['Tesla Model S','VW ID. Polo','Fiat 500','BMW iX'],'lv':['Tesla Model S','VW ID. Polo','Fiat 500','BMW iX']}[mk];th='w';c=f"{q['photo']}: Volkswagen, Fiat, BMW, Alpine"
     else:
         t={'ua':[('Вгадай авто',760,0),('за ліхтарями',950,34)],'lv':[('Atpazīsti auto',760,0),('pēc lukturiem',950,56)]}[mk]
         q7='url(@)'
@@ -40,9 +40,9 @@ ONE={
  'golf1':('2027-01-07',{'ua':dict(l=[('Яким було',560,0),('ваше перше',740,34),('авто?',760,36)],sub='марка, рік і найсмішніша історія ↓',bar=(0,560)),
                         'lv':dict(l=[('Kāds bija',560,0),('jūsu pirmais',800,44),('auto?',620,46)],sub='marka, gads un smieklīgākais stāsts ↓',bar=(0,560))},
          dict(img='k_golf1.png',x=60,y=905,w=970,h=396,c=(660,740,330),subw=420,suby=800,star=(960,700),foot='',cr='Volkswagen')),
- 'morning':('2027-01-11',{'ua':dict(l=[('Авто сьогодні',620,0),('завелося',950,34),('з першого разу.',620,40),('Я — ні.',400,34)],sub='понеділок, ранок',bar=(0,760)),
-                          'lv':dict(l=[('Auto šorīt',480,0),('iedarbojās',950,56),('ar pirmo reizi.',620,44),('Es – nē.',340,44)],sub='pirmdienas rīts',bar=(0,760))},
-         dict(img='k_citro.png',x=440,y=835,w=600,h=456,c=(650,690,340),subw=300,suby=1110,star=(960,640),foot='',cr='Citroën')),
+ 'morning':('2027-01-11',{'ua':dict(l=[('Авто сьогодні',620,0),('завелося',950,34),('з першого разу.',620,40),('Я — ні.',400,34)],sub='',bar=(0,760)),
+                          'lv':dict(l=[('Auto šorīt',480,0),('iedarbojās',950,56),('ar pirmo reizi.',620,44),('Es – nē.',340,44)],sub='',bar=(0,760))},
+         dict(img='k_citro.png',x=440,y=835,w=600,h=456,c=(650,690,340),subw=300,suby=2500,star=(960,640),foot='',cr='Citroën')),
  'colour':('2027-01-11',{'ua':dict(l=[('Якого кольору',800,0),('ваше авто?',950,34)],sub='і чи обрали б ви цей колір знову? ↓',bar=(0,700))},
          dict(img='k_f1.png',x=330,y=905,w=420,h=346,c=(330,560,430),subw=230,suby=620,star=(930,600),foot='',cr='Fiat',extra3=1)),
 }
@@ -52,7 +52,7 @@ async def main():
         d=f'{REPO}/{date}/{mk}'; os.makedirs(d,exist_ok=True); n=len(slides)
         for i,s in enumerate(slides,1):
             s=dict(s); s.setdefault('foot','')
-            for H,suf in ([(1350,str(i))]+([(1920,'story1')] if i==1 else [])):
+            for H,suf in ([(1350,str(i))]+([(1920,'story1')] if i==1 and key!='morning' else [])):
                 v=dict(s)
                 if H==1920 and key=='push': v.update(x=70,w=1010,h=612,y=1004,c=(560,760,480),star=(930,560))
                 if H==1920: v['auto']=0; v['extra']=v.get('extra','')

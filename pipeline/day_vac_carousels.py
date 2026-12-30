@@ -3,7 +3,7 @@ import asyncio, os, sys
 sys.path[:0]=['/home/claude/day']
 import tpl; from tpl import *
 REPO='/home/claude/am-media'; NB='\u00a0'; W=1080
-for k,b in {'m3a.jpg':'BMW','m3b.jpg':'BMW','fiat_t1.jpg':'Fiat','bx_fi.jpg':'Porsche','idt1.jpg':'Volkswagen','idt2.jpg':'Volkswagen','ps1.jpg':'Volkswagen','ps2.jpg':'Volkswagen','ps3.jpg':'Volkswagen','pv1.jpg':'Volkswagen','pv2.jpg':'Volkswagen','pb9.jpg':'Volkswagen'}.items():
+for k,b in {'m3a.jpg':'BMW','m3b.jpg':'BMW','fiat_t1.jpg':'Fiat','bx_fi.jpg':'Porsche','idt1.jpg':'Volkswagen','idt2.jpg':'Volkswagen','ps1.jpg':'Volkswagen','ps2.jpg':'Volkswagen','ps3.jpg':'Volkswagen','ps03.jpg':'Volkswagen','pv1.jpg':'Volkswagen','pv2.jpg':'Volkswagen','pb9.jpg':'Volkswagen'}.items():
     tpl.PHOTO_CR[k]={'ua':f'Фото: {b}','lv':f'Foto: {b}'}
 BG,FG,LINE='#F6F5F2','#111','#DDD9D2'
 def card(m,i,n,photo,pos,title,items,note,ph=560):
@@ -67,13 +67,13 @@ P['2027-01-06','passat']={
    ('pv1.jpg','50% 60%','1974: універсал',['За нього Passat полюбили родини','І ті, хто багато їздить']),
    'STAT',
    ('pb9.jpg','35% 78%','З 2023: лише універсал',['Вийшло дев\'яте покоління','Седана в Європі більше немає'])],
-   ('ps3.jpg','А у вашій родині','був Passat?'),('ІСТОРІЯ',['1973: перший Passat','1974: з\'явився універсал','2019: 30-мільйонний Passat','2023: у Європі лише універсал'],'pv1.jpg')),
+   ('ps03.jpg','А у вашій родині','був Passat?'),('ІСТОРІЯ',['1973: перший Passat','1974: з\'явився універсал','2019: 30-мільйонний Passat','2023: у Європі лише універсал'],'pv1.jpg')),
  'lv':(cov('VW Passat: kāpēc','<br>tas joprojām ir visur','Vairāk nekā 50 gadi uz ceļiem','ps1.jpg',tag='MODEĻA VĒSTURE'),[
    ('ps2.jpg','50% 50%','1973: pirmais Passat',['Parādījās gadu pirms Golf','Motors priekšā un priekšējā piedziņa','Dizainu veidoja Džordžeto Džudžaro']),
    ('pv1.jpg','50% 60%','1974: universālis',['Tā dēļ Passat iemīļoja ģimenes','Un tie, kas daudz brauc']),
    'STAT',
    ('pb9.jpg','35% 78%','No 2023: tikai universālis',['Iznāca devītā paaudze','Sedana Eiropā vairs nav'])],
-   ('ps3.jpg','Vai jūsu ģimenē','ir bijis Passat?'),('VĒSTURE',['1973: pirmais Passat','1974: parādās universālis','2019: 30 miljonais Passat','2023: Eiropā tikai universālis'],'pv1.jpg'))}
+   ('ps03.jpg','Vai jūsu ģimenē','ir bijis Passat?'),('VĒSTURE',['1973: pirmais Passat','1974: parādās universālis','2019: 30 miljonais Passat','2023: Eiropā tikai universālis'],'pv1.jpg'))}
 P['2027-01-09','dakar']={
  'ua':(cov('Стартує','<br>«Дакар-2027»','9–23 січня: з Португалії до Марокко','px_30180761.jpg'),[
    ('px_18186229.jpg','50% 45%','Маршрут',['Старт — Лоле, Португалія','Фініш — 23 січня в Марракеші','12 етапів і пролог']),
