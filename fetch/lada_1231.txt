@@ -1,0 +1,10 @@
+lada1231/lada/01.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023114-xl.jpg
+lada1231/lada/02.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023115-xl.jpg
+lada1231/lada/03.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023116-xl.jpg
+lada1231/lada/04.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023117-xl.jpg
+lada1231/lada/05.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023118-xl.jpg
+lada1231/lada/06.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023119-xl.jpg
+lada1231/lada/07.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023120-xl.jpg
+lada1231/lada/08.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023121-xl.jpg
+lada1231/lada/09.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023122-xl.jpg
+lada1231/lada/10.jpg https://cdn.automoto.ua/auto/vaz-lada-2170-chernyiy-sedan-2008-xta21703080137995-73987617-1749023123-xl.jpg
